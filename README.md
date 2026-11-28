@@ -4,7 +4,7 @@ A digital wedding invitation web page for Varun & Spandana.
 
 ## 🌐 Live Website
 Guests can view the interactive wedding invitation at:
-👉 **[https://chinmaycholin.github.io/Varun-Spandana-Wedding/](https://chinmaycholin.github.io/Varun-Spandana-Wedding/)**
+👉 **[https://weedingcards.github.io/Varun-Spandana-Wedding/](https://weedingcards.github.io/Varun-Spandana-Wedding/)**
 
 ## 📲 Social Sharing & Link Preview
 When this link is shared on WhatsApp, iMessage, Telegram, Instagram, Facebook, or Twitter, a rich cover preview card featuring the wedding invitation artwork is automatically displayed. Tapping or clicking anywhere on the preview card opens the interactive wedding invitation in the browser.
